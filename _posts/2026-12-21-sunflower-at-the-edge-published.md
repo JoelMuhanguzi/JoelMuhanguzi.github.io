@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Sunflower at the Edge is out in PMLR"
+image: /assets/images/blog/sunflower-chat-screen.jpg
 description: "Our AfriLang AI 2026 paper on offline speech translation for African languages on Raspberry Pi boards is now published in PMLR volume 362."
 tags: [edge-ai, african-languages, raspberry-pi, publications]
 ---
@@ -10,6 +11,11 @@ Our paper, **Sunflower at the Edge: Offline Speech Translation for African Langu
 - Paper: [proceedings.mlr.press/v362/muhanguzi26a](https://proceedings.mlr.press/v362/muhanguzi26a.html)
 - PDF: [muhanguzi26a.pdf](https://raw.githubusercontent.com/mlresearch/v362/main/assets/muhanguzi26a/muhanguzi26a.pdf)
 - Reviews and discussion: [OpenReview](https://openreview.net/forum?id=aqDmyqDlTt)
+
+<figure>
+  <img src="/assets/images/blog/sunflower-chat-screen.jpg" alt="A small touchscreen showing the Sunflower Chat app answering a question about photosynthesis in Luganda" width="750" height="1000" loading="lazy">
+  <figcaption>Sunflower Chat running fully offline on a Raspberry Pi touchscreen, answering in Luganda.</figcaption>
+</figure>
 
 ## The question
 
@@ -22,6 +28,11 @@ We started from a first prototype that reloaded the Gemma model on every request
 - **Pipeline B** keeps a quantized Sunflower-Gemma model loaded in memory with llama.cpp, so one model does the translation.
 - **Pipeline C** splits the job: a Whisper-based speech recognizer feeds a dedicated NLLB-1.3B translator running in int8 with CTranslate2.
 - **Pipeline D** is Pipeline C with a compact ONNX text-to-speech voice.
+
+<figure>
+  <img src="/assets/images/blog/raspberry-pi-5-setup.jpg" alt="A Raspberry Pi 5 board with an active cooler and heatsink, connected to power, USB and HDMI" width="750" height="1000" loading="lazy">
+  <figcaption>The Raspberry Pi 5 test board. The active cooler matters: sustained inference gets the board hot.</figcaption>
+</figure>
 
 ## What we found
 

@@ -26,3 +26,6 @@ h1{font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.4rem);line-height:1.2;m
 .post-list time{color:var(--text3);font-size:.8rem}
 .empty{color:var(--text2)}
 footer{max-width:720px;margin:0 auto;padding:2rem 1.5rem;color:var(--text3);font-size:.8rem;border-top:1px solid var(--border)}
+.post figure{margin:2rem auto;max-width:420px;text-align:center}
+.post figure img{width:100%;height:auto;border:1px solid var(--border)}
+.post figcaption{font-size:.85rem;color:var(--text3);margin-top:.5rem}
