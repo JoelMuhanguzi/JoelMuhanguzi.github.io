@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{% seo %}
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234338ca'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='600' fill='white' text-anchor='middle'%3EJM%3C/text%3E%3C/svg%3E">
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/blog.css">
+<script>
+  try {
+    const p = localStorage.getItem('theme');
+    if (p === 'dark' || (!p && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.setAttribute('data-theme','dark');
+  } catch (e) {}
+</script>
+</head>
+<body>
+<header class="bar">
+  <a href="/">Joel Muhanguzi</a>
+  <nav><a href="/blog/">Blog</a><a href="/#publications">Publications</a><a href="/feed.xml">RSS</a></nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer>Joel Tibabwetiza Muhanguzi · Kampala, Uganda</footer>
+</body>
+</html>

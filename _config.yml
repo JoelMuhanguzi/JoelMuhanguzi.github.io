@@ -1,0 +1,13 @@
+title: Joel Tibabwetiza Muhanguzi
+description: Notes on edge AI, environmental sensing and embedded hardware.
+url: https://joelmuhanguzi.github.io
+author: Joel Tibabwetiza Muhanguzi
+permalink: /blog/:year/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+feed:
+  path: feed.xml
+exclude:
+  - README.md
